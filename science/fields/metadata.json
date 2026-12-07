@@ -1,0 +1,136 @@
+{
+  "source_commit": "88cac9bc35e5133b1c9e438f795e70d9d1262532",
+  "panels": [
+    {
+      "name": "parent",
+      "n": 342,
+      "xmin": 0.0,
+      "xmax": 4.0,
+      "ymin": 0.0,
+      "ymax": 5.0,
+      "counts": {
+        "-1": 23095,
+        "1": 28220,
+        "2": 65649
+      },
+      "class_pixel_sha256": "124eac34732aab7c59937a9b0a9a6e241b38e6d52b7c21ac3da1544881a3bff8",
+      "unmirrored": true,
+      "batch": 1024,
+      "source_stride": 3,
+      "wall_seconds": 9.241553375031799,
+      "cpu_seconds": 8.830213,
+      "finite_final": 51320,
+      "finite_escape_seen": 65649,
+      "finite_threshold": 1e+100
+    },
+    {
+      "name": "inset",
+      "n": 342,
+      "xmin": 1.0,
+      "xmax": 3.0,
+      "ymin": 1.0,
+      "ymax": 3.0,
+      "counts": {
+        "-1": 42808,
+        "1": 42138,
+        "2": 32018
+      },
+      "class_pixel_sha256": "70fc13b83b764588de40ddd4af98f7ca3c737c1024365fde5ca3e984005ddbe0",
+      "unmirrored": true,
+      "batch": 1024,
+      "source_stride": 3,
+      "wall_seconds": 10.980634165927768,
+      "cpu_seconds": 10.739674000000003,
+      "finite_final": 84963,
+      "finite_escape_seen": 32018,
+      "finite_threshold": 1e+100
+    }
+  ],
+  "labels": {
+    "1": "P+",
+    "-1": "P-",
+    "0": "unresolved at 1000 (finite)",
+    "2": "observed extreme growth/escape",
+    "3": "nonfinite without recorded finite escape"
+  },
+  "train_steps": 1000,
+  "learning_rate": 2.7,
+  "float": "binary64",
+  "x": "e_parallel",
+  "y": "e_perp",
+  "parallel_vector": [
+    0.6895875203598432,
+    0.6895875203598432,
+    0.15642586667160546,
+    0.15642586667160546
+  ],
+  "transverse_vector": [
+    0.2830205088097782,
+    -0.2830205088097782,
+    0.6479964441206868,
+    -0.6479964441206868
+  ],
+  "input_X": [
+    [
+      1.764052345967664
+    ],
+    [
+      0.4001572083672233
+    ],
+    [
+      0.9787379841057392
+    ],
+    [
+      2.240893199201458
+    ],
+    [
+      1.8675579901499675
+    ],
+    [
+      -0.977277879876411
+    ],
+    [
+      0.9500884175255894
+    ],
+    [
+      -0.1513572082976979
+    ]
+  ],
+  "input_Y": [
+    [
+      -0.10321885179355784
+    ],
+    [
+      0.41059850193837233
+    ],
+    [
+      0.144043571160878
+    ],
+    [
+      1.454273506962975
+    ],
+    [
+      0.7610377251469934
+    ],
+    [
+      0.12167501649282841
+    ],
+    [
+      0.44386323274542566
+    ],
+    [
+      0.33367432737426683
+    ]
+  ],
+  "seed_basis": 0,
+  "seed_data": 0,
+  "comparison_tolerance": "strict distance <3, tie goes to P+; origin belongs to both planes",
+  "source_data_sha256": "90dca0d2b14b82dd957c1aedc23f18f83d65e7aaae2030119fc080515ca61e5a",
+  "jax": "0.6.0",
+  "jaxlib": "0.6.0",
+  "numpy": "1.26.4",
+  "python": "3.11.13 (main, Aug 18 2025, 19:05:01) [Clang 20.1.4 ]",
+  "backend": "cpu",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "byte_format": "row-major signed int8, y low-to-high, x low-to-high"
+}

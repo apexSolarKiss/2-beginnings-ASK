@@ -1,0 +1,5 @@
+# Preserve the computation record and vendored notices byte for byte.
+science/fields/*.i8 binary
+science/fields/*.csv -text
+science/vendor/** -text
+web/vendor/** -text

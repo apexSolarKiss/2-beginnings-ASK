@@ -1,0 +1,383 @@
+{
+  "parent": {
+    "samples": 116964,
+    "exact_matches": 116709,
+    "agreement": 0.9978198420026675,
+    "mismatches": 255,
+    "confusion_ref_rows_raw_output_columns": {
+      "-1": {
+        "-1": 23015,
+        "0": 0,
+        "1": 36,
+        "2": 42,
+        "3": 0
+      },
+      "0": {
+        "-1": 33,
+        "0": 0,
+        "1": 48,
+        "2": 65558,
+        "3": 0
+      },
+      "1": {
+        "-1": 47,
+        "0": 0,
+        "1": 28136,
+        "2": 49,
+        "3": 0
+      }
+    },
+    "vertical_flip_control_agreement": 0.3716613658903594,
+    "reference_i8_sha256": "28f3ffab8aba0bfbdd375c78556706a70baf4a7b5b1e343a0f42f8bbc9f9a1a9"
+  },
+  "inset": {
+    "samples": 116964,
+    "exact_matches": 116476,
+    "agreement": 0.9958277760678499,
+    "mismatches": 488,
+    "confusion_ref_rows_raw_output_columns": {
+      "-1": {
+        "-1": 42637,
+        "0": 0,
+        "1": 89,
+        "2": 72,
+        "3": 0
+      },
+      "0": {
+        "-1": 70,
+        "0": 0,
+        "1": 89,
+        "2": 31879,
+        "3": 0
+      },
+      "1": {
+        "-1": 101,
+        "0": 0,
+        "1": 41960,
+        "2": 67,
+        "3": 0
+      }
+    },
+    "vertical_flip_control_agreement": 0.34859443931466094,
+    "reference_i8_sha256": "d8f18f8f5d1c5ba0ef8b20e330b87e7c0b8172bb24b3fd806fbcd82a2a0c7a43"
+  },
+  "pair": {
+    "panel": "inset",
+    "selection": "closest reference-matched, independently replaying horizontal opposite pair to Fig. 3c center (2,1.4), by midpoint",
+    "candidate_rank": 1,
+    "points": [
+      {
+        "x": 1.997067448680352,
+        "y": 1.3988269794721409,
+        "label": 1,
+        "dplus": 5.042575125162663e-06,
+        "dminus": 1.9891800877961299,
+        "observed_escape": false,
+        "final": [
+          0.5237752666301856,
+          0.5237771508703448,
+          0.8454962353063616,
+          0.8455009126135907
+        ],
+        "initial_theta": [
+          1.7730495133938928,
+          0.9812560664597918,
+          1.2188279150995043,
+          -0.5940419021765522
+        ],
+        "col": 170,
+        "row": 68,
+        "source_col": 510,
+        "source_row": 204,
+        "reference_label": 1
+      },
+      {
+        "x": 2.002932551319648,
+        "y": 1.3988269794721409,
+        "label": -1,
+        "dplus": 1.7894571220415036,
+        "dminus": 3.108161290652945e-09,
+        "observed_escape": false,
+        "final": [
+          0.4562226162754946,
+          -0.45622261549885085,
+          0.769675337383055,
+          -0.7696753343734885
+        ],
+        "initial_theta": [
+          1.7770940149795809,
+          0.9853005680454798,
+          1.219745368862974,
+          -0.5931244484130824
+        ],
+        "col": 171,
+        "row": 68,
+        "source_col": 513,
+        "source_row": 204,
+        "reference_label": -1
+      }
+    ],
+    "duplicate_replay_same_final": true,
+    "axis_distance": 0.0058651026392961825,
+    "four_weight_euclidean_distance": 0.005865102639295889
+  },
+  "anchor_controls": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "label": 1,
+      "dplus": 0.0,
+      "dminus": 0.0,
+      "observed_escape": false,
+      "final": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "initial_theta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "panel": "parent",
+      "row": 0,
+      "col": 0,
+      "reference_label": 1,
+      "grid_label": 1
+    },
+    {
+      "x": 4.0,
+      "y": 0.0,
+      "label": 2,
+      "dplus": null,
+      "dminus": null,
+      "observed_escape": true,
+      "final": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_theta": [
+        2.7583500814393727,
+        2.7583500814393727,
+        0.6257034666864218,
+        0.6257034666864218
+      ],
+      "panel": "parent",
+      "row": 0,
+      "col": 341,
+      "reference_label": 0,
+      "grid_label": 2
+    },
+    {
+      "x": 0.0,
+      "y": 5.0,
+      "label": 2,
+      "dplus": null,
+      "dminus": null,
+      "observed_escape": true,
+      "final": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_theta": [
+        1.415102544048891,
+        -1.415102544048891,
+        3.239982220603434,
+        -3.239982220603434
+      ],
+      "panel": "parent",
+      "row": 341,
+      "col": 0,
+      "reference_label": 0,
+      "grid_label": 2
+    },
+    {
+      "x": 4.0,
+      "y": 5.0,
+      "label": 2,
+      "dplus": null,
+      "dminus": null,
+      "observed_escape": true,
+      "final": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_theta": [
+        4.173452625488263,
+        1.3432475373904817,
+        3.865685687289856,
+        -2.614278753917012
+      ],
+      "panel": "parent",
+      "row": 341,
+      "col": 341,
+      "reference_label": 0,
+      "grid_label": 2
+    },
+    {
+      "x": 2.099706744868035,
+      "y": 2.3167155425219943,
+      "label": -1,
+      "dplus": 1.3836494319485342,
+      "dminus": 1.2828614788192752e-07,
+      "observed_escape": false,
+      "final": [
+        -0.36090588102314075,
+        0.36090580319752585,
+        -0.590227473908667,
+        0.5902273719257792
+      ],
+      "initial_theta": [
+        2.1036095792884826,
+        0.79225355606429,
+        1.829671880915578,
+        -1.172774986271182
+      ],
+      "panel": "parent",
+      "row": 158,
+      "col": 179,
+      "reference_label": -1,
+      "grid_label": -1
+    },
+    {
+      "x": 0.9970674486803519,
+      "y": 1.5689149560117301,
+      "label": -1,
+      "dplus": 1.9802672894708089,
+      "dminus": 2.2685622449947234e-08,
+      "observed_escape": false,
+      "final": [
+        0.633658116942879,
+        -0.633658122104243,
+        0.7608166698961906,
+        -0.7608166919868625
+      ],
+      "initial_theta": [
+        1.1316003786967097,
+        0.24353016043728842,
+        1.1726184524132355,
+        -0.8606841728334944
+      ],
+      "panel": "parent",
+      "row": 107,
+      "col": 85,
+      "reference_label": -1,
+      "grid_label": -1
+    },
+    {
+      "x": 1.0,
+      "y": 1.0,
+      "label": -1,
+      "dplus": 1.7707888795902138,
+      "dminus": 1.0651403710725934e-07,
+      "observed_escape": false,
+      "final": [
+        0.48273858011327075,
+        -0.48273859761052157,
+        0.742217414819347,
+        -0.7422175198864033
+      ],
+      "initial_theta": [
+        0.9726080291696213,
+        0.40656701155006497,
+        0.8044223107922923,
+        -0.49157057744908134
+      ],
+      "panel": "inset",
+      "row": 0,
+      "col": 0,
+      "reference_label": -1,
+      "grid_label": -1
+    },
+    {
+      "x": 3.0,
+      "y": 3.0,
+      "label": 2,
+      "dplus": null,
+      "dminus": null,
+      "observed_escape": true,
+      "final": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_theta": [
+        2.917824087508864,
+        1.2197010346501949,
+        2.4132669323768767,
+        -1.4747117323472438
+      ],
+      "panel": "inset",
+      "row": 341,
+      "col": 341,
+      "reference_label": 0,
+      "grid_label": 2
+    },
+    {
+      "x": 1.5865102639296187,
+      "y": 1.879765395894428,
+      "label": 2,
+      "dplus": null,
+      "dminus": null,
+      "observed_escape": true,
+      "final": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "initial_theta": [
+        1.6260498377177213,
+        0.5620255201396109,
+        1.4662525353392926,
+        -0.9699100493021164
+      ],
+      "panel": "inset",
+      "row": 150,
+      "col": 100,
+      "reference_label": 0,
+      "grid_label": 2
+    },
+    {
+      "x": 2.1143695014662756,
+      "y": 2.2903225806451615,
+      "label": -1,
+      "dplus": 1.8108413466812712,
+      "dminus": 0.00011015325363503553,
+      "observed_escape": false,
+      "final": [
+        0.891002060152799,
+        -0.8909992482202742,
+        0.16100359067485093,
+        -0.16089347331780918
+      ],
+      "initial_theta": [
+        2.1062510837533246,
+        0.8098345595278889,
+        1.8148629698782521,
+        -1.153378806416507
+      ],
+      "panel": "inset",
+      "row": 220,
+      "col": 190,
+      "reference_label": -1,
+      "grid_label": -1
+    }
+  ],
+  "replay_summary": {
+    "compared": 10,
+    "class_matches_grid": 10
+  },
+  "check_analytic_one_step_max_abs_error": 2.220446049250313e-16,
+  "replay_method": "Pinned train_step with one initialization per batch and 1000 separate host calls. Forward/gradient formula is also independently checked analytically at (2,1.4).",
+  "verification_process_cpu_seconds": 1.5236610000000002
+}

@@ -1,0 +1,60 @@
+{
+  "panel": "inset",
+  "selection": "closest reference-matched, independently replaying horizontal opposite pair to Fig. 3c center (2,1.4), by midpoint",
+  "candidate_rank": 1,
+  "points": [
+    {
+      "x": 1.997067448680352,
+      "y": 1.3988269794721409,
+      "label": 1,
+      "dplus": 5.042575125162663e-06,
+      "dminus": 1.9891800877961299,
+      "observed_escape": false,
+      "final": [
+        0.5237752666301856,
+        0.5237771508703448,
+        0.8454962353063616,
+        0.8455009126135907
+      ],
+      "initial_theta": [
+        1.7730495133938928,
+        0.9812560664597918,
+        1.2188279150995043,
+        -0.5940419021765522
+      ],
+      "col": 170,
+      "row": 68,
+      "source_col": 510,
+      "source_row": 204,
+      "reference_label": 1
+    },
+    {
+      "x": 2.002932551319648,
+      "y": 1.3988269794721409,
+      "label": -1,
+      "dplus": 1.7894571220415036,
+      "dminus": 3.108161290652945e-09,
+      "observed_escape": false,
+      "final": [
+        0.4562226162754946,
+        -0.45622261549885085,
+        0.769675337383055,
+        -0.7696753343734885
+      ],
+      "initial_theta": [
+        1.7770940149795809,
+        0.9853005680454798,
+        1.219745368862974,
+        -0.5931244484130824
+      ],
+      "col": 171,
+      "row": 68,
+      "source_col": 513,
+      "source_row": 204,
+      "reference_label": -1
+    }
+  ],
+  "duplicate_replay_same_final": true,
+  "axis_distance": 0.0058651026392961825,
+  "four_weight_euclidean_distance": 0.005865102639295889
+}
