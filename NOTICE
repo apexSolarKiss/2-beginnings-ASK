@@ -1,0 +1,31 @@
+2 beginnings
+Copyright 2026 Andrew S Klug // ASK
+Artist: asymptotic system key // Andrew S Klug
+
+ASK-authored program code and technical documentation are available under the
+Apache License, Version 2.0 in LICENSE. ASK makes its independently computed
+numerical results available on the same terms to the extent it holds rights in
+them. These results include the coordinate, class, endpoint and comparison data
+in science/fields and the corresponding display data in web/field-data.js.
+
+The artistic composition, exported artwork plates, retained plate, catalogue
+image and social preview are portfolio artworks of Andrew S Klug. All rights
+in that material are reserved.
+
+Research model, software and underlying training dataset: Andrew Ly and Pulin Gong.
+Upstream source: https://github.com/anly2178/riddled_basins_neural_network
+Pinned revision: 88cac9bc35e5133b1c9e438f795e70d9d1262532
+The redistributed files in science/vendor retain upstream's MIT license and
+copyright in science/vendor/LICENSE. The paper and its reference figure are
+credited in science/SCIENCE.md and on the making page.
+
+Instrument shell, surface styles and export routines: design-system-ASK.
+https://github.com/apexSolarKiss/design-system-ASK
+Source revision: 9602e2164d021f86a6cde1a8c4642002698c3538
+The vendored distribution includes its Apache 2.0 LICENSE and NOTICE.
+The shared ASK browser icons identify the artist's ASK property.
+
+Fonts: Inter and JetBrains Mono, distributed under the SIL Open Font License
+1.1. Retained notices: web/vendor/fonts/Inter-OFL.txt and
+web/vendor/fonts/JetBrainsMono-OFL.txt. In the offline edition the web files
+sit at the top level, including vendor/LICENSE, vendor/NOTICE and vendor/fonts/.

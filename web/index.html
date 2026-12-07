@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>2 beginnings // asymptotic system key</title>
+  <meta name="description" content="A map of neural-network training destinations and a finer view of one small region. Recolor the diptych, inspect the two starting points, or save a plate.">
+  <meta name="author" content="asymptotic system key // Andrew S Klug">
+  <link rel="canonical" href="https://2-beginnings.a-s-k.studio/">
+  <meta property="og:site_name" content="2 beginnings">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2 beginnings // asymptotic system key">
+  <meta property="og:description" content="A map of neural-network training destinations and a finer view of one small region. Recolor the diptych, inspect the two starting points, or save a plate.">
+  <meta property="og:url" content="https://2-beginnings.a-s-k.studio/">
+  <meta property="og:image" content="https://2-beginnings.a-s-k.studio/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A violet and muted lavender field on white at left and a larger, independently sampled detail of its upper right quadrant at right.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="2 beginnings // asymptotic system key">
+  <meta name="twitter:description" content="A map of neural-network training destinations and a finer view of one small region. Recolor the diptych, inspect the two starting points, or save a plate.">
+  <meta name="twitter:image" content="https://2-beginnings.a-s-k.studio/og-image.jpg">
+  <meta name="twitter:image:alt" content="A violet and muted lavender field on white at left and a larger, independently sampled detail of its upper right quadrant at right.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/colors_and_type.css">
+  <link rel="stylesheet" href="vendor/surface-action.css">
+  <link rel="stylesheet" href="vendor/surface-panel.css">
+  <link rel="stylesheet" href="vendor/surface-treatments.css">
+  <link rel="stylesheet" href="vendor/instrument.css">
+  <style>
+    body { margin: 0 }
+    #coordinates { font: var(--fw-regular) var(--fs-caption)/1.6 var(--font-mono); white-space: pre-line; font-variant-numeric: tabular-nums }
+    .study-copy { line-height: 1.48; margin: 0 }
+    .inst-panel-body h1 { margin: 0 }
+    .palette-key { display: flex; gap: var(--space-2) var(--space-4); flex-wrap: wrap; margin: 0; padding: 0; list-style: none; color: var(--fg-1) }
+    .palette-key li { display: inline-flex; align-items: center; gap: var(--space-2) }
+    .palette-chip { display: inline-block; width: 1em; height: 1em; border-radius: 50%; border: 1px solid var(--line-2); flex: none; forced-color-adjust: none }
+    .color-history { gap: var(--space-2); }
+    .color-history button:disabled { opacity: .52; cursor: default; }
+    @media (max-width: 389px) {
+      .inst[data-expanded="true"] .inst-bar-actions { flex: 1 1 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .inst[data-expanded="true"] .inst-bar-spacer { display: none; }
+    }
+    .artist-credit { text-transform: none }
+    .study-links { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+    .study-link { color: inherit; text-underline-offset: .2em }
+  </style>
+  <noscript><style>#inst { display: none } .static-plate { margin: var(--space-4) } .static-plate img { width: 100%; height: auto; max-width: 1200px }</style></noscript>
+</head>
+<body>
+<noscript>
+  <main class="static-plate">
+    <h1>2 beginnings</h1>
+    <p>asymptotic system key // Andrew S Klug</p>
+    <img src="card.jpg" width="1200" height="900" alt="The opening violet and lavender diptych with its parent field and independently computed detail.">
+    <p>Enable JavaScript to recolor the diptych and export a plate.</p>
+    <p><a href="making/index.html">Making + sources</a> · <a href="https://a-s-k.studio/asymptotic-system-key#2-beginnings">part of asymptotic system key</a></p>
+  </main>
+</noscript>
+<div class="inst" id="inst">
+  <header class="inst-head">
+    <p class="caption artist-credit">asymptotic system key // Andrew S Klug</p>
+    <div class="inst-row">
+      <button class="surface-action surface-action--secondary" id="window-button" type="button">full window</button>
+      <button class="surface-action surface-action--secondary" id="fullscreen" type="button">fullscreen</button>
+    </div>
+  </header>
+  <div class="inst-pin" id="pin">
+    <main class="inst-stage surface-material-panel surface-attach-free surface-elevation-flush" aria-label="Basin diptych">
+      <div class="inst-fit" id="fit">
+        <canvas id="canvas" tabindex="0" role="img" aria-label="2 beginnings, a computed parent basin field and a newly sampled detail from its upper right quadrant."></canvas>
+      </div>
+    </main>
+    <div class="inst-bar">
+      <p class="inst-status" id="status" role="status"></p>
+      <div class="inst-bar-actions">
+        <button class="surface-action" id="recolor" aria-keyshortcuts="R" title="Draw another color pairing (R)" type="button">Recolor</button>
+        <button class="surface-action surface-action--secondary" id="save" aria-describedby="save-size" type="button">save PNG</button>
+        <span class="inst-bar-spacer" aria-hidden="true"></span>
+        <button class="surface-action surface-action--secondary inst-when-expanded inst-wide-only" id="fullscreen-bar" type="button">fullscreen</button>
+        <button class="surface-disclosure-trigger" id="panel-toggle" aria-controls="panel" aria-expanded="false" type="button" hidden><span class="surface-disclosure-label">controls</span><span class="surface-disclosure-indicator" aria-hidden="true">▼</span></button>
+        <button class="surface-action surface-action--secondary" id="exit-view" type="button" hidden>exit</button>
+      </div>
+    </div>
+  </div>
+  <aside class="inst-panel surface-panel" id="panel" aria-label="Instrument controls">
+    <div class="inst-panel-body">
+      <h1 class="surface-panel-title">2 beginnings</h1>
+      <div class="inst-col">
+        <p class="study-copy">A map of where neural networks land after training. The panel on the right samples one small region again, at finer spacing.</p>
+        <fieldset class="inst-field">
+          <legend class="caption">view</legend>
+          <div class="inst-seg inst-seg--two">
+            <label class="surface-choice-label"><input type="radio" name="mode" value="plate" checked><span class="surface-choice">art plate</span></label>
+            <label class="surface-choice-label"><input type="radio" name="mode" value="source"><span class="surface-choice">source view</span></label>
+          </div>
+        </fieldset>
+        <div class="inst-field" id="palette-controls">
+          <h2 class="caption">Plate colors</h2>
+          <ul class="palette-key inst-note" id="palette-key" aria-label="Current destination colors" aria-live="polite" aria-atomic="true">
+            <li><span class="palette-chip" id="plus-chip" aria-hidden="true"></span><span id="plus-label"></span></li>
+            <li><span class="palette-chip" id="minus-chip" aria-hidden="true"></span><span id="minus-label"></span></li>
+          </ul>
+          <div class="inst-row color-history">
+            <button class="surface-action surface-action--secondary" id="undo-color" type="button" disabled>Undo</button>
+            <button class="surface-action surface-action--secondary" id="original-colors" type="button" disabled>Original colors</button>
+          </div>
+        </div>
+        <p class="inst-note" id="mode-note"></p>
+        <div class="inst-field" id="pair-record" hidden>
+          <h2 class="caption">checked pair · (parallel, transverse)</h2>
+          <div id="coordinates"></div>
+        </div>
+      </div>
+      <div class="inst-col inst-col--second">
+        <fieldset class="inst-field" id="frame-options">
+          <legend class="caption">export frame</legend>
+          <div class="inst-seg">
+            <label class="surface-choice-label"><input type="radio" name="frame" value="wide" checked><span class="surface-choice">16:9</span></label>
+            <label class="surface-choice-label"><input type="radio" name="frame" value="four-three"><span class="surface-choice">4:3</span></label>
+            <label class="surface-choice-label"><input type="radio" name="frame" value="square"><span class="surface-choice">1:1</span></label>
+          </div>
+        </fieldset>
+        <p class="inst-note" id="save-size"></p>
+        <nav class="inst-note study-links" aria-label="About this artwork">
+          <a class="study-link" id="making-link" href="making/">Making + sources</a>
+          <a class="study-link" href="https://github.com/apexSolarKiss/2-beginnings-ASK">Source on GitHub</a>
+          <a class="study-link" href="https://a-s-k.studio/asymptotic-system-key#2-beginnings">part of asymptotic system key</a>
+        </nav>
+      </div>
+    </div>
+  </aside>
+</div>
+<script src="vendor/instrument.js"></script>
+<script src="field-data.js"></script>
+<script src="palettes.js"></script>
+<script src="diptych.js"></script>
+</body>
+</html>

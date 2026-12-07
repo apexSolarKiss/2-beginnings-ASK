@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Making + sources // 2 beginnings</title>
+  <meta name="description" content="How the training fields, nearby starts and color pairings became the diptych 2 beginnings, by asymptotic system key.">
+  <link rel="canonical" href="https://2-beginnings.a-s-k.studio/making/">
+  <meta property="og:title" content="Making + sources // 2 beginnings">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://2-beginnings.a-s-k.studio/making/">
+  <meta property="og:image" content="https://2-beginnings.a-s-k.studio/og-image.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../vendor/colors_and_type.css">
+  <link rel="stylesheet" href="reading.css">
+</head>
+<body>
+  <main>
+    <header>
+      <nav aria-label="Artwork and catalogue">
+        <a href="../index.html">← 2 beginnings</a>
+        <a href="https://a-s-k.studio/asymptotic-system-key#2-beginnings">asymptotic system key ↗</a>
+      </nav>
+      <h1>Making + sources</h1>
+      <p class="intro">Two nearly identical beginnings can reach different endings. Here, each beginning is a set of starting weights for a small neural network. The data and the training rule stay fixed.</p>
+    </header>
+
+    <figure>
+      <img src="../plate-cyan-plum.png" width="3840" height="2160" alt="A cyan and muted-plum field, symmetric on the left. On the right, a detail opens into curved bands of the same two colors on white.">
+      <figcaption>2 beginnings, 2026. Retained cyan/plum rendition. The instrument opens in violet and muted lavender.</figcaption>
+    </figure>
+
+    <section>
+      <h2>The field and its detail</h2>
+      <p>Each colored cell corresponds to a training run. The left panel shows the broad field, reflected across both axes as in the researchers’ figure. The right panel returns to a square inside it and trains a new grid of starts at finer spacing. Both panels keep the same orientation. In Source view, the box on the left locates that square, and the ring on the right locates the pair behind the title.</p>
+      <p>At the same transverse coordinate, about 1.398827, one start had parallel coordinate 1.99706745 and the next 2.00293255. The first reached the P+ plane and the second P−. Their separation in the four starting weights was about 0.0058651. Both destinations matched the published labels and repeated in single-start checks. We chose this pair because its outcomes differ. It tells us what can happen here. Estimating how often it happens would take a different experiment.</p>
+    </section>
+
+    <section>
+      <h2>What the colors do</h2>
+      <p>P+ and P− are two training destinations. The opening plate assigns violet to P+ and muted lavender to P−. White is the ground and, inside the field, marks runs that showed extreme numerical growth. Source view uses blue for P+ and orange for P−.</p>
+      <p>Recolor chooses one of the other three color pairings and applies it to both panels. The field, the detail and the selected pair stay fixed. Undo steps back through color choices. A saved PNG carries the frame and colors selected when Save was pressed.</p>
+    </section>
+
+    <section>
+      <h2>What was computed</h2>
+      <p>This study uses Andrew Ly and Pulin Gong’s model and the configuration for Figure 3a–b of their revised preprint. A network with two hidden tanh units learns from eight examples. Each run takes 1,000 full-batch updates with a learning rate of 2.7, using 64-bit arithmetic. A finite endpoint goes to the nearer invariant plane when its distance under the authors’ metric is below 3.</p>
+      <p>Each grid contains 342 × 342 starts, every third index along each of the figure’s original axes. The parent quadrant spans [0, 4] × [0, 5]. The inset spans [1, 3] × [1, 3]. All off-plane starts on these grids crossed a finite maximum absolute weight of 10<sup>100</sup> and ended above that threshold or with a nonfinite value. The archived data distinguish this numerical-escape observation from other unassigned endpoints.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Agreement with the published labels at the sampled coordinates</caption>
+          <thead><tr><th scope="col">Field</th><th scope="col">Matches / starts</th><th scope="col">Agreement</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Parent</th><td>116,709 / 116,964</td><td>99.78%</td></tr>
+            <tr><th scope="row">Inset</th><td>116,476 / 116,964</td><td>99.58%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>This is a computed study. Exact figure reproduction remains open. The source repository contains the fields, endpoint data, all 743 discrepant coordinates across the two grids and the scripts for repeating the comparison. <a href="https://github.com/apexSolarKiss/2-beginnings-ASK/tree/main/science">Computation and replay instructions ↗</a></p>
+    </section>
+
+    <section>
+      <h2>Sources + credits</h2>
+      <p><strong>Andrew Ly and Pulin Gong</strong> developed the research model, code and training data. <a href="https://arxiv.org/abs/2510.05606v3">Revised preprint ↗</a> · <a href="https://doi.org/10.1038/s42256-026-01336-3">Journal article ↗</a> · <a href="https://github.com/anly2178/riddled_basins_neural_network/tree/88cac9bc35e5133b1c9e438f795e70d9d1262532">Research code used here ↗</a></p>
+      <p><strong>asymptotic system key // Andrew S Klug.</strong> ASK set the artistic direction, selected the violet/lavender opening and directed bounded recoloring. Codex-74 computed the fields, composed and implemented the diptych, proposed the four-pair catalog and retained the cyan/plum rendition. ASK’s design system supplies the instrument controls and export machinery. Inter and JetBrains Mono supply the type. <a href="https://github.com/apexSolarKiss/2-beginnings-ASK/blob/main/NOTICE">Credits and reuse terms ↗</a></p>
+    </section>
+    <footer><a href="../index.html">Return to the instrument</a> · <a href="https://github.com/apexSolarKiss/2-beginnings-ASK/releases/latest">Offline edition ↗</a></footer>
+  </main>
+</body>
+</html>
